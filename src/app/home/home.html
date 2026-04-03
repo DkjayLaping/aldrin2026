@@ -1,0 +1,242 @@
+<div class="database-container">
+  <div class="scanlines"></div>
+  
+  <header class="db-header">
+    <div class="header-left">
+      <div class="logo-small">
+        <svg viewBox="0 0 50 50" class="mini-emblem">
+          <circle cx="25" cy="25" r="23" fill="none" stroke="#e74c3c" stroke-width="2"/>
+          <path d="M25 15 L30 22 L35 20 L32 28 L38 30 L32 32 L35 40 L30 38 L25 45 L20 38 L15 40 L18 32 L12 30 L18 28 L15 20 L20 22 Z" fill="#fff"/>
+        </svg>
+      </div>
+      <div class="header-title">
+        <h1>HERO ASSOCIATION</h1>
+        <span class="db-subtitle">CENTRAL DATABASE // CLASSIFIED</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="search-box">
+        <input type="text" placeholder="SEARCH HERO ID...">
+        <button class="search-btn">⌕</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="db-nav">
+    <a routerLink="/" class="nav-item">
+      <span class="nav-icon">◄</span>
+      <span>EXIT</span>
+    </a>
+    <a routerLink="/home" class="nav-item active">
+      <span class="nav-icon">◈</span>
+      <span>REGISTRY</span>
+    </a>
+    <a routerLink="/login" class="nav-item">
+      <span class="nav-icon">◉</span>
+      <span>ACCESS</span>
+    </a>
+    <a routerLink="/about" class="nav-item">
+      <span class="nav-icon">◊</span>
+      <span>INFO</span>
+    </a>
+  </nav>
+
+  <main class="db-content">
+    <div class="class-tabs">
+      <button class="class-tab s-class active" data-class="s">
+        <span class="class-letter">S</span>
+        <span class="class-info">
+          <strong>S-CLASS</strong>
+          <small>17 OPERATIVES</small>
+        </span>
+      </button>
+      <button class="class-tab a-class" data-class="a">
+        <span class="class-letter">A</span>
+        <span class="class-info">
+          <strong>A-CLASS</strong>
+          <small>38 OPERATIVES</small>
+        </span>
+      </button>
+      <button class="class-tab b-class" data-class="b">
+        <span class="class-letter">B</span>
+        <span class="class-info">
+          <strong>B-CLASS</strong>
+          <small>101 OPERATIVES</small>
+        </span>
+      </button>
+      <button class="class-tab c-class" data-class="c">
+        <span class="class-letter">C</span>
+        <span class="class-info">
+          <strong>C-CLASS</strong>
+          <small>390 OPERATIVES</small>
+        </span>
+      </button>
+    </div>
+
+    <div class="heroes-display">
+      <div class="section-header">
+        <h2>S-CLASS HEROES OPERATIVES</h2>
+        <div class="threat-badge">THREAT LEVEL: Dragon+++</div>
+      </div>
+      
+      <div class="hero-grid">
+        <!-- BLAST -->
+        <div class="hero-card s-rank" style="background-image: url('/blastt.gif');">
+          <div class="card-bg-overlay"></div>
+          <div class="rank-number">01</div>
+          <div class="hero-image">
+            <img src="/blasto.png" alt="Blast" class="hero-img">
+          </div>
+          <div class="hero-details">
+            <h3>BLAST</h3>
+            <p class="hero-title">The Top Hero</p>
+            <div class="hero-stats">
+              <span class="stat">STR: ???</span>
+              <span class="stat">SPD: ???</span>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- TATSUMAKI -->
+        <div class="hero-card s-rank" style="background-image: url('/tat.gif');">
+          <div class="card-bg-overlay"></div>
+          <div class="rank-number">02</div>
+          <div class="hero-image">
+            <img src="/tatsumaki.png" alt="Tatsumaki" class="hero-img">
+          </div>
+          <div class="hero-details">
+            <h3>TATSUMAKI</h3>
+            <p class="hero-title">Terrible Tornado</p>
+            <div class="hero-stats">
+              <span class="stat">ESP: MAX</span>
+              <span class="stat">PWR: S</span>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- BANG -->
+        <div class="hero-card s-rank" style="background-image: url('/banggif.gif');">
+          <div class="card-bg-overlay"></div>
+          <div class="rank-number">03</div>
+          <div class="hero-image">
+            <img src="/bang.png" alt="Bang" class="hero-img">
+          </div>
+          <div class="hero-details">
+            <h3>BANG</h3>
+            <p class="hero-title">Silver Fang</p>
+            <div class="hero-stats">
+              <span class="stat">MTR: S</span>
+              <span class="stat">EXP: S</span>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- ATOMIC SAMURAI -->
+        <div class="hero-card s-rank" style="background-image: url('/atom.gif');">
+          <div class="card-bg-overlay"></div>
+          <div class="rank-number">04</div>
+          <div class="hero-image">
+            <img src="/atomic.png" alt="Atomic Samurai" class="hero-img">
+          </div>
+          <div class="hero-details">
+            <h3>KAMIKAZE</h3>
+            <p class="hero-title">Atomic Samurai</p>
+            <div class="hero-stats">
+              <span class="stat">SPD: S</span>
+              <span class="stat">TEC: S</span>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- CHILD EMPEROR -->
+        <div class="hero-card s-rank" style="background-image: url('/child1.gif');">
+          <div class="card-bg-overlay"></div>
+          <div class="rank-number">05</div>
+          <div class="hero-image">
+            <img src="/child.png" alt="Child Emperor" class="hero-img">
+          </div>
+          <div class="hero-details">
+            <h3>CHILD EMPEROR</h3>
+            <p class="hero-title">Child Emperor</p>
+            <div class="hero-stats">
+              <span class="stat">INT: S</span>
+              <span class="stat">TEC: S</span>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- METAL KNIGHT -->
+        <div class="hero-card s-rank" style="background-image: url('/robot.gif');">
+          <div class="card-bg-overlay"></div>
+          <div class="rank-number">06</div>
+          <div class="hero-image">
+            <img src="/metal.png" alt="Metal Knight" class="hero-img">
+          </div>
+          <div class="hero-details">
+            <h3>BOFOI</h3>
+            <p class="hero-title">Metal Knight</p>
+            <div class="hero-stats">
+              <span class="stat">FIRE: S</span>
+              <span class="stat">TEC: S</span>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- KING -->
+        <div class="hero-card s-rank" style="background-image: url('/king2.gif');">
+          <div class="card-bg-overlay"></div>
+          <div class="rank-number">07</div>
+          <div class="hero-image">
+            <img src="/king.png" alt="King" class="hero-img">
+          </div>
+          <div class="hero-details">
+            <h3>KING</h3>
+            <p class="hero-title">The Strongest Man</p>
+            <div class="hero-stats">
+              <span class="stat">LCK: MAX</span>
+              <span class="stat">INT: A</span>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+
+        <!-- ZOMBIEMAN -->
+        <div class="hero-card s-rank" style="background-image: url('/zombie.gif');">
+          <div class="card-bg-overlay"></div>
+          <div class="rank-number">08</div>
+          <div class="hero-image">
+            <img src="/zombieman.png" alt="Zombieman" class="hero-img">
+          </div>
+          <div class="hero-details">
+            <h3>ZOMBIEMAN</h3>
+            <p class="hero-title">Undead Hero</p>
+            <div class="hero-stats">
+              <span class="stat">REG: S</span>
+              <span class="stat">STA: S</span>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="db-footer">
+    <div class="footer-left">
+      <span class="status-indicator">●</span>
+      <span>DATABASE CONNECTED</span>
+    </div>
+    <div class="footer-center">
+      <span>ENCRYPTION: AES-256 // SECURE</span>
+    </div>
+    <div class="footer-right">
+      <span>LAST UPDATE: 2026.04.02</span>
+    </div>
+  </footer>
+</div>
