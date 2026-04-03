@@ -14,7 +14,6 @@
   overflow: hidden;
 }
 
-/* Top Bar */
 .top-bar {
   position: fixed;
   top: 0;
@@ -53,7 +52,7 @@
   50% { opacity: 0.3; }
 }
 
-/* Main Content */
+
 .main-content {
   display: flex;
   height: 100vh;
@@ -126,7 +125,7 @@
   font-weight: 700;
 }
 
-/* Stats Grid */
+
 .stats-grid {
   display: flex;
   gap: 0;
@@ -162,7 +161,7 @@
   background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
 }
 
-/* HOVER EFFECTS FOR ALL BOXES */
+
 .stat-box:hover {
   transform: translateY(-5px) scale(1.05);
   box-shadow: 0 10px 30px rgba(231, 76, 60, 0.4);
@@ -215,7 +214,7 @@
   color: rgba(255, 255, 255, 0.9);
 }
 
-/* Access Button */
+
 .access-btn {
   display: inline-flex;
   align-items: center;
@@ -265,7 +264,7 @@
   transform: translateX(5px);
 }
 
-/* Right Panel - Emblem */
+
 .right-panel {
   flex: 1;
   display: flex;
@@ -338,7 +337,7 @@
   50% { transform: scale(1.1); opacity: 0.8; }
 }
 
-/* Radar Pings */
+
 .radar-pings {
   position: absolute;
   width: 100%;
@@ -385,7 +384,7 @@
   }
 }
 
-/* Navigation Bar */
+
 .nav-bar {
   position: fixed;
   top: 50px;
@@ -429,7 +428,7 @@
   background: #c0392b;
 }
 
-/* Footer */
+
 .footer-bar {
   position: fixed;
   bottom: 0;
@@ -448,7 +447,7 @@
   color: #555;
 }
 
-/* Responsive */
+
 @media (max-width: 1024px) {
   .main-content {
     flex-direction: column;

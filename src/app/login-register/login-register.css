@@ -15,7 +15,6 @@
   flex-direction: column;
 }
 
-/* Scanlines */
 .scanlines {
   position: fixed;
   top: 0;
@@ -34,7 +33,7 @@
   opacity: 0.3;
 }
 
-/* Header */
+
 .auth-header {
   background: rgba(0, 0, 0, 0.9);
   border-bottom: 2px solid #e74c3c;
@@ -96,7 +95,7 @@
   background: rgba(255, 255, 255, 0.1);
 }
 
-/* Main */
+
 .auth-main {
   flex: 1;
   display: flex;
@@ -132,7 +131,6 @@
   font-size: 16px;
 }
 
-/* Tabs */
 .tabs {
   display: flex;
   background: #0f3460;
@@ -171,7 +169,7 @@
   background: rgba(255,255,255,0.05);
 }
 
-/* Tab Content */
+
 .tab-content {
   display: none;
   padding: 40px;
@@ -181,7 +179,7 @@
   display: block;
 }
 
-/* Form */
+
 .auth-form {
   display: flex;
   flex-direction: column;
@@ -280,7 +278,7 @@
   color: white;
 }
 
-/* Form Options */
+
 .form-options {
   display: flex;
   justify-content: space-between;
@@ -335,7 +333,7 @@
   color: #c0392b;
 }
 
-/* Submit Button */
+
 .submit-btn {
   padding: 18px;
   background: #e74c3c;
@@ -375,7 +373,7 @@
   box-shadow: 0 10px 30px rgba(46, 204, 113, 0.3);
 }
 
-/* Footer */
+
 .auth-footer {
   background: rgba(0, 0, 0, 0.9);
   border-top: 1px solid #333;
@@ -408,7 +406,7 @@
   50% { opacity: 0.3; }
 }
 
-/* Responsive */
+
 @media (max-width: 768px) {
   .auth-header {
     flex-direction: column;
