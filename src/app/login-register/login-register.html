@@ -17,7 +17,7 @@
     <nav class="auth-nav">
       <a routerLink="/" class="nav-link">[EXIT]</a>
       <a routerLink="/home" class="nav-link">[DATABASE]</a>
-      <a routerLink="/about" class="nav-link">[INFO]</a>
+      <a routerLink="about-us" class="nav-link">[INFO]</a>
     </nav>
   </header>
 
@@ -39,18 +39,24 @@
         </button>
       </div>
       
+      
       <div class="tab-content" [class.active]="activeTab === 'login'">
-        <form class="auth-form">
+        <form class="auth-form" (ngSubmit)="login()">
           <div class="form-header">
             <h3>CREDENTIAL VERIFICATION</h3>
             <p class="form-subtitle">Enter your Hero Association credentials</p>
           </div>
           
           <div class="input-group">
-            <label>HERO ID / EMAIL</label>
+            <label>HERO ID</label>
             <div class="input-wrapper">
               <span class="input-icon">◆</span>
-              <input type="text" placeholder="Enter your hero ID" required>
+              <input 
+                type="text" 
+                [(ngModel)]="username"
+                name="username"
+                placeholder="Enter your hero ID" 
+                required>
             </div>
           </div>
           
@@ -58,28 +64,31 @@
             <label>ACCESS CODE</label>
             <div class="input-wrapper">
               <span class="input-icon">◆</span>
-              <input type="password" placeholder="Enter access code" required>
+              <input 
+                type="password" 
+                [(ngModel)]="password"
+                name="password"
+                placeholder="Enter access code" 
+                required>
             </div>
           </div>
           
-          <div class="form-options">
-            <label class="checkbox-wrapper">
-              <input type="checkbox">
-              <span class="checkmark"></span>
-              <span class="label-text">Remember me</span>
-            </label>
-            <a href="#" class="forgot-link">Forgot Code?</a>
-          </div>
+          <p class="error" *ngIf="errorMessage" style="color: #e74c3c; margin-bottom: 10px;">{{ errorMessage }}</p>
           
           <button type="submit" class="submit-btn">
             <span class="btn-icon">→</span>
             ACCESS DATABASE
           </button>
+          
+          <p class="demo-cred" style="margin-top: 15px; font-size: 12px; color: #888;">
+            Demo → <strong>hero123 / heropassword</strong>
+          </p>
         </form>
       </div>
       
+      
       <div class="tab-content" [class.active]="activeTab === 'register'">
-        <form class="auth-form">
+        <form class="auth-form" (ngSubmit)="register()">
           <div class="form-header">
             <h3>NEW HERO REGISTRATION</h3>
             <p class="form-subtitle">Apply for Hero Association membership</p>
@@ -89,7 +98,12 @@
             <label>FULL NAME</label>
             <div class="input-wrapper">
               <span class="input-icon">◆</span>
-              <input type="text" placeholder="Enter your full name" required>
+              <input 
+                type="text" 
+                [(ngModel)]="regFullName"
+                name="regFullName"
+                placeholder="Enter your full name" 
+                required>
             </div>
           </div>
           
@@ -97,7 +111,12 @@
             <label>HERO NAME</label>
             <div class="input-wrapper">
               <span class="input-icon">◆</span>
-              <input type="text" placeholder="Enter your hero alias" required>
+              <input 
+                type="text" 
+                [(ngModel)]="regHeroName"
+                name="regHeroName"
+                placeholder="Enter your hero alias" 
+                required>
             </div>
           </div>
           
@@ -105,7 +124,12 @@
             <label>EMAIL ADDRESS</label>
             <div class="input-wrapper">
               <span class="input-icon">◆</span>
-              <input type="email" placeholder="Enter email address" required>
+              <input 
+                type="email" 
+                [(ngModel)]="regEmail"
+                name="regEmail"
+                placeholder="Enter email address" 
+                required>
             </div>
           </div>
           
@@ -113,7 +137,12 @@
             <label>CREATE PASSWORD</label>
             <div class="input-wrapper">
               <span class="input-icon">◆</span>
-              <input type="password" placeholder="Min 8 characters" required>
+              <input 
+                type="password" 
+                [(ngModel)]="regPassword"
+                name="regPassword"
+                placeholder="Min 8 characters" 
+                required>
             </div>
           </div>
           
@@ -121,7 +150,7 @@
             <label>HERO CLASS</label>
             <div class="input-wrapper select-wrapper">
               <span class="input-icon">◆</span>
-              <select required>
+              <select [(ngModel)]="regHeroClass" name="regHeroClass" required>
                 <option value="">Select Class</option>
                 <option value="s">S-Class</option>
                 <option value="a">A-Class</option>

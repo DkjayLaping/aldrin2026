@@ -1,0 +1,150 @@
+<div class="database-container">
+  <div class="scanlines"></div>
+  
+  <header class="db-header">
+    <div class="header-left">
+      <div class="logo-small">
+        <svg viewBox="0 0 50 50" class="mini-emblem">
+          <circle cx="25" cy="25" r="23" fill="none" stroke="#e74c3c" stroke-width="2"/>
+          <path d="M25 15 L30 22 L35 20 L32 28 L38 30 L32 32 L35 40 L30 38 L25 45 L20 38 L15 40 L18 32 L12 30 L18 28 L15 20 L20 22 Z" fill="#fff"/>
+        </svg>
+      </div>
+      <div class="header-title">
+        <h1>HERO ASSOCIATION</h1>
+        <span class="db-subtitle">CENTRAL DATABASE // CLASSIFIED</span>
+      </div>
+    </div>
+    <div class="header-right">
+      <div class="search-box">
+        <input 
+          type="text" 
+          placeholder="SEARCH HERO ID..." 
+          [(ngModel)]="searchQuery"
+          (keyup.enter)="onSearch()"
+          (input)="searchQuery.length === 0 && clearSearch()">
+        <button class="search-btn" (click)="onSearch()">⌕</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="db-nav">
+    <a routerLink="/" class="nav-item">
+      <span class="nav-icon">◄</span>
+      <span>EXIT</span>
+    </a>
+    <a routerLink="/home" class="nav-item active">
+      <span class="nav-icon">◈</span>
+      <span>REGISTRY</span>
+    </a>
+    <a routerLink="/login" class="nav-item">
+      <span class="nav-icon">◉</span>
+      <span>ACCESS</span>
+    </a>
+    <a routerLink="/about" class="nav-item">
+      <span class="nav-icon">◊</span>
+      <span>INFO</span>
+    </a>
+  </nav>
+
+  <main class="db-content">
+    
+    <div class="search-results-container" *ngIf="showSearchResults">
+      <div class="section-header">
+        <h2>SEARCH RESULTS</h2>
+        <button class="clear-search-btn" (click)="clearSearch()">✕ CLEAR</button>
+      </div>
+      <div class="hero-grid" *ngIf="searchResults.length > 0">
+        <div class="hero-card b-rank" *ngFor="let hero of searchResults" [style.background-image]="'url(' + hero.bgImage + ')'">
+          <div class="card-bg-overlay"></div>
+          <div class="rank-number">{{ hero.id }}</div>
+          <div class="hero-image">
+            <img [src]="hero.image" [alt]="hero.name" class="hero-img">
+          </div>
+          <div class="hero-details">
+            <h3>{{ hero.name }}</h3>
+            <p class="hero-title">{{ hero.title }}</p>
+            <div class="hero-stats">
+              <span class="stat" *ngFor="let stat of hero.stats">{{ stat }}</span>
+            </div>
+          </div>
+          <div class="card-glow"></div>
+        </div>
+      </div>
+      <div class="no-results" *ngIf="searchResults.length === 0">
+        <p>NO HEROES FOUND MATCHING "{{ searchQuery }}"</p>
+      </div>
+    </div>
+
+    
+    <div *ngIf="!showSearchResults">
+      <div class="class-tabs">
+        <a routerLink="/home" class="class-tab s-class">
+          <span class="class-letter">S</span>
+          <span class="class-info">
+            <strong>S-CLASS</strong>
+            <small>17 OPERATIVES</small>
+          </span>
+        </a>
+        <a routerLink="/aclass" class="class-tab a-class">
+          <span class="class-letter">A</span>
+          <span class="class-info">
+            <strong>A-CLASS</strong>
+            <small>38 OPERATIVES</small>
+          </span>
+        </a>
+        <a routerLink="/bclass" class="class-tab b-class active">
+          <span class="class-letter">B</span>
+          <span class="class-info">
+            <strong>B-CLASS</strong>
+            <small>101 OPERATIVES</small>
+          </span>
+        </a>
+        <a routerLink="/cclass" class="class-tab c-class">
+          <span class="class-letter">C</span>
+          <span class="class-info">
+            <strong>C-CLASS</strong>
+            <small>390 OPERATIVES</small>
+          </span>
+        </a>
+      </div>
+
+      <div class="heroes-display">
+        <div class="section-header">
+          <h2>B-CLASS HEROES OPERATIVES</h2>
+          <div class="threat-badge">THREAT LEVEL: Tiger+</div>
+        </div>
+        
+        <div class="hero-grid">
+          <div class="hero-card b-rank" *ngFor="let hero of heroes" [style.background-image]="'url(' + hero.bgImage + ')'">
+            <div class="card-bg-overlay"></div>
+            <div class="rank-number">{{ hero.id }}</div>
+            <div class="hero-image">
+              <img [src]="hero.image" [alt]="hero.name" class="hero-img">
+            </div>
+            <div class="hero-details">
+              <h3>{{ hero.name }}</h3>
+              <p class="hero-title">{{ hero.title }}</p>
+              <div class="hero-stats">
+                <span class="stat" *ngFor="let stat of hero.stats">{{ stat }}</span>
+              </div>
+            </div>
+            <div class="card-glow"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="db-footer">
+    <div class="footer-left">
+      <span class="status-indicator">●</span>
+      <span>DATABASE CONNECTED</span>
+    </div>
+    <div class="footer-center">
+      <span>ENCRYPTION: AES-256 // SECURE</span>
+    </div>
+    <div class="footer-right">
+      <span>LAST UPDATE: 2026.04.10</span>
+    </div>
+  </footer>
+</div>
