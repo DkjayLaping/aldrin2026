@@ -228,7 +228,7 @@
 
 .class-tab:hover {
   transform: translateY(-2px);
-  box-shadow: 0 5px 20px rgba(52, 152, 219, 0.3);
+  box-shadow: 0 5px 20px rgba(149, 165, 166, 0.3);
 }
 
 .class-tab.active {
@@ -316,12 +316,12 @@
 }
 
 .threat-badge {
-  background: rgba(52, 152, 219, 0.2);
-  border: 1px solid #3498db;
+  background: rgba(149, 165, 166, 0.2);
+  border: 1px solid #95a5a6;
   padding: 8px 20px;
   font-size: 12px;
   letter-spacing: 2px;
-  color: #3498db;
+  color: #95a5a6;
   font-weight: 700;
 }
 
@@ -354,20 +354,20 @@
   z-index: 1;
 }
 
-.hero-card.b-rank { border-color: #3498db; }
+.hero-card.c-rank { border-color: #95a5a6; }
 .hero-card.s-rank { border-color: #e74c3c; }
 .hero-card.a-rank { border-color: #f39c12; }
-.hero-card.c-rank { border-color: #95a5a6; }
+.hero-card.b-rank { border-color: #3498db; }
 
 .hero-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
 
-.hero-card.b-rank:hover { box-shadow: 0 10px 30px rgba(52, 152, 219, 0.4); }
+.hero-card.c-rank:hover { box-shadow: 0 10px 30px rgba(149, 165, 166, 0.4); }
 .hero-card.s-rank:hover { box-shadow: 0 10px 30px rgba(231, 76, 60, 0.4); }
 .hero-card.a-rank:hover { box-shadow: 0 10px 30px rgba(243, 156, 18, 0.4); }
-.hero-card.c-rank:hover { box-shadow: 0 10px 30px rgba(149, 165, 166, 0.4); }
+.hero-card.b-rank:hover { box-shadow: 0 10px 30px rgba(52, 152, 219, 0.4); }
 
 .rank-number {
   position: absolute;
@@ -391,10 +391,10 @@
   background: #1a1a2e;
 }
 
-.hero-card.b-rank .hero-image { border-color: #3498db; }
+.hero-card.c-rank .hero-image { border-color: #95a5a6; }
 .hero-card.s-rank .hero-image { border-color: #e74c3c; }
 .hero-card.a-rank .hero-image { border-color: #f39c12; }
-.hero-card.c-rank .hero-image { border-color: #95a5a6; }
+.hero-card.b-rank .hero-image { border-color: #3498db; }
 
 .hero-img {
   width: 100%;
@@ -443,7 +443,7 @@
   left: -50%;
   width: 200%;
   height: 200%;
-  background: radial-gradient(circle, rgba(52, 152, 219, 0.1) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(149, 165, 166, 0.1) 0%, transparent 70%);
   opacity: 0;
   transition: opacity 0.3s ease;
   pointer-events: none;

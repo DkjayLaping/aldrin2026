@@ -1,4 +1,4 @@
-<div class="database-container">
+﻿<div class="database-container">
   <div class="scanlines"></div>
   
   <header class="db-header">
@@ -22,26 +22,26 @@
           [(ngModel)]="searchQuery"
           (keyup.enter)="onSearch()"
           (input)="searchQuery.length === 0 && clearSearch()">
-        <button class="search-btn" (click)="onSearch()">⌕</button>
+        <button class="search-btn" (click)="onSearch()">âŒ•</button>
       </div>
     </div>
   </header>
 
   <nav class="db-nav">
     <a routerLink="/" class="nav-item">
-      <span class="nav-icon">◄</span>
+      <span class="nav-icon">â—„</span>
       <span>EXIT</span>
     </a>
     <a routerLink="/home" class="nav-item active">
-      <span class="nav-icon">◈</span>
+      <span class="nav-icon">â—ˆ</span>
       <span>REGISTRY</span>
     </a>
     <a routerLink="/login" class="nav-item">
-      <span class="nav-icon">◉</span>
+      <span class="nav-icon">â—‰</span>
       <span>ACCESS</span>
     </a>
     <a routerLink="/about" class="nav-item">
-      <span class="nav-icon">◊</span>
+      <span class="nav-icon">â—Š</span>
       <span>INFO</span>
     </a>
   </nav>
@@ -51,10 +51,10 @@
     <div class="search-results-container" *ngIf="showSearchResults">
       <div class="section-header">
         <h2>SEARCH RESULTS</h2>
-        <button class="clear-search-btn" (click)="clearSearch()">✕ CLEAR</button>
+        <button class="clear-search-btn" (click)="clearSearch()">âœ• CLEAR</button>
       </div>
       <div class="hero-grid" *ngIf="searchResults.length > 0">
-        <div class="hero-card b-rank" *ngFor="let hero of searchResults" [style.background-image]="'url(' + hero.bgImage + ')'">
+        <div class="hero-card c-rank" *ngFor="let hero of searchResults" [style.background-image]="'url(' + hero.bgImage + ')'">
           <div class="card-bg-overlay"></div>
           <div class="rank-number">{{ hero.id }}</div>
           <div class="hero-image">
@@ -92,14 +92,14 @@
             <small>38 OPERATIVES</small>
           </span>
         </a>
-        <a routerLink="/bclass" class="class-tab b-class active">
+        <a routerLink="/bclass" class="class-tab b-class">
           <span class="class-letter">B</span>
           <span class="class-info">
             <strong>B-CLASS</strong>
             <small>101 OPERATIVES</small>
           </span>
         </a>
-        <a routerLink="/cclass" class="class-tab c-class">
+        <a routerLink="/cclass" class="class-tab c-class active">
           <span class="class-letter">C</span>
           <span class="class-info">
             <strong>C-CLASS</strong>
@@ -110,12 +110,12 @@
 
       <div class="heroes-display">
         <div class="section-header">
-          <h2>B-CLASS HEROES OPERATIVES</h2>
-          <div class="threat-badge">THREAT LEVEL: Tiger+</div>
+          <h2>C-CLASS HEROES OPERATIVES</h2>
+          <div class="threat-badge">THREAT LEVEL: Wolf+</div>
         </div>
         
         <div class="hero-grid">
-          <div class="hero-card b-rank" *ngFor="let hero of heroes" [style.background-image]="'url(' + hero.bgImage + ')'">
+          <div class="hero-card c-rank" *ngFor="let hero of heroes" [style.background-image]="'url(' + hero.bgImage + ')'">
             <div class="card-bg-overlay"></div>
             <div class="rank-number">{{ hero.id }}</div>
             <div class="hero-image">
@@ -137,7 +137,7 @@
 
   <footer class="db-footer">
     <div class="footer-left">
-      <span class="status-indicator">●</span>
+      <span class="status-indicator">â—</span>
       <span>DATABASE CONNECTED</span>
     </div>
     <div class="footer-center">

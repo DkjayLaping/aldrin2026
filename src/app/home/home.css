@@ -522,3 +522,44 @@
 .search-results-container {
   margin-bottom: 30px;
 }
+/* Make cards clickable */
+.hero-card {
+  cursor: pointer !important;
+  position: relative;
+}
+
+/* Ensure overlay doesn't block clicks */
+.card-bg-overlay {
+  pointer-events: none; /* ← THIS IS CRITICAL! */
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 1;
+}
+
+/* Ensure content is above overlay and clickable */
+.hero-image, .hero-details, .rank-number {
+  position: relative;
+  z-index: 2;
+  pointer-events: none; /* Let clicks pass through to card */
+}
+
+/* But make sure images don't block */
+.hero-img {
+  pointer-events: none;
+}
+
+/* Hover effect to show it's clickable */
+.hero-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(231, 76, 60, 0.6);
+  border-color: #ff4444;
+}
+
+/* Click effect */
+.hero-card:active {
+  transform: translateY(-2px);
+}
